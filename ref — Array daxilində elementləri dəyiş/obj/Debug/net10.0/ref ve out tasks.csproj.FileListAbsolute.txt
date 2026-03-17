@@ -1,0 +1,15 @@
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\bin\Debug\net10.0\ref ve out tasks.exe
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\bin\Debug\net10.0\ref ve out tasks.deps.json
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\bin\Debug\net10.0\ref ve out tasks.runtimeconfig.json
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\bin\Debug\net10.0\ref ve out tasks.dll
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\bin\Debug\net10.0\ref ve out tasks.pdb
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\obj\Debug\net10.0\ref ve out tasks.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\obj\Debug\net10.0\ref ve out tasks.AssemblyInfoInputs.cache
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\obj\Debug\net10.0\ref ve out tasks.AssemblyInfo.cs
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\obj\Debug\net10.0\ref ve out tasks.csproj.CoreCompileInputs.cache
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\obj\Debug\net10.0\ref ve out tasks.sourcelink.json
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\obj\Debug\net10.0\ref ve out tasks.dll
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\obj\Debug\net10.0\refint\ref ve out tasks.dll
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\obj\Debug\net10.0\ref ve out tasks.pdb
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\obj\Debug\net10.0\ref ve out tasks.genruntimeconfig.cache
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\obj\Debug\net10.0\ref\ref ve out tasks.dll

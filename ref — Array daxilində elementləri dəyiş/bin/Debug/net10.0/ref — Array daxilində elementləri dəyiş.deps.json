@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ref — Array daxilində elementləri dəyiş/1.0.0": {
+        "runtime": {
+          "ref — Array daxilində elementləri dəyiş.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ref — Array daxilində elementləri dəyiş/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

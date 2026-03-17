@@ -1,0 +1,15 @@
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\obj\Debug\net10.0\ref — Array daxilində elementləri dəyiş.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\obj\Debug\net10.0\ref — Array daxilində elementləri dəyiş.AssemblyInfoInputs.cache
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\obj\Debug\net10.0\ref — Array daxilində elementləri dəyiş.AssemblyInfo.cs
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\obj\Debug\net10.0\ref — Array daxilində elementləri dəyiş.csproj.CoreCompileInputs.cache
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\obj\Debug\net10.0\ref — Array daxilində elementləri dəyiş.sourcelink.json
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\bin\Debug\net10.0\ref — Array daxilində elementləri dəyiş.exe
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\bin\Debug\net10.0\ref — Array daxilində elementləri dəyiş.deps.json
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\bin\Debug\net10.0\ref — Array daxilində elementləri dəyiş.runtimeconfig.json
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\bin\Debug\net10.0\ref — Array daxilində elementləri dəyiş.dll
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\bin\Debug\net10.0\ref — Array daxilində elementləri dəyiş.pdb
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\obj\Debug\net10.0\ref — Array daxilində elementləri dəyiş.dll
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\obj\Debug\net10.0\refint\ref — Array daxilində elementləri dəyiş.dll
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\obj\Debug\net10.0\ref — Array daxilində elementləri dəyiş.pdb
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\obj\Debug\net10.0\ref — Array daxilində elementləri dəyiş.genruntimeconfig.cache
+C:\Users\Inci\source\repos\ref — Array daxilində elementləri dəyiş\ref — Array daxilində elementləri dəyiş\obj\Debug\net10.0\ref\ref — Array daxilində elementləri dəyiş.dll
